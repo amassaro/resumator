@@ -1,0 +1,38 @@
+{
+  "name": "resume-generator",
+  "version": "1.0.0",
+  "description": "CLI tool to generate resumes in multiple formats",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "resume": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "generate": "node dist/cli.js generate",
+    "sync": "node dist/cli.js sync",
+    "preview": "node dist/cli.js preview"
+  },
+  "keywords": [
+    "resume",
+    "cli",
+    "generator",
+    "pdf"
+  ],
+  "author": "Anthony Massaro",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "@octokit/rest": "^22.0.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "handlebars": "^4.7.8",
+    "puppeteer": "^24.36.1",
+    "yaml": "^2.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "typescript": "^5.9.3"
+  }
+}

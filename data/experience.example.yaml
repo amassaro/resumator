@@ -1,0 +1,48 @@
+positions:
+  # Position with GitHub auto-generation
+  - company: Acme Corp
+    title: Staff Software Engineer
+    start: "2022-01"
+    end: present
+    location: Remote
+    shortlist: true
+    githubOrg: acme-corp  # Auto-generates summary/highlights from PRs
+
+  # Position with manual content
+  - company: TechStartup Inc
+    title: Senior Software Engineer
+    start: "2019-06"
+    end: "2021-12"
+    location: San Francisco, CA
+    shortlist: true
+    summary: Led backend platform development for a high-growth fintech startup, building scalable microservices handling millions of daily transactions.
+    highlights:
+      - Architected event-driven microservices platform using Node.js and Kafka, processing 2M+ daily transactions with 99.99% uptime
+      - Led migration from monolith to microservices, reducing deployment time from hours to minutes
+      - Mentored team of 5 engineers on best practices for distributed systems
+      - Implemented comprehensive observability stack with Datadog, reducing MTTR by 60%
+
+  - company: Big Tech Company
+    title: Software Engineer
+    start: "2016-03"
+    end: "2019-05"
+    location: Seattle, WA
+    shortlist: true
+    summary: Full-stack development on customer-facing e-commerce platform serving millions of users.
+    highlights:
+      - Built real-time inventory management system using React and GraphQL
+      - Optimized database queries reducing page load times by 40%
+      - Developed A/B testing framework used across 20+ product teams
+      - Contributed to design system used by 100+ engineers
+
+  - company: Previous Company
+    title: Junior Software Engineer
+    start: "2014-01"
+    end: "2016-02"
+    location: Austin, TX
+    shortlist: false  # Not included in short resume
+    summary: Early career development building web applications and learning software engineering fundamentals.
+    highlights:
+      - Developed internal tools using Python and Django
+      - Built customer portal with React and REST APIs
+      - Participated in on-call rotation and incident response

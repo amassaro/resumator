@@ -1,0 +1,10 @@
+node_modules/
+dist/
+output/
+*.log
+.DS_Store
+
+# Personal data files (use *.example.yaml as templates)
+data/profile.yaml
+data/experience.yaml
+data/projects.yaml

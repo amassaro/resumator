@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 11pt;
+  line-height: 1.4;
+  color: #333;
+  background: white;
+}
+
+.resume {
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 0.5in;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #7b4b94;
+}
+
+.name {
+  font-size: 36pt;
+  font-weight: 300;
+  color: #7b4b94;
+  letter-spacing: 2px;
+}
+
+.name .last {
+  font-weight: 700;
+}
+
+.contact-info {
+  text-align: right;
+  font-size: 10pt;
+}
+
+.contact-info a {
+  color: #333;
+  text-decoration: none;
+}
+
+.contact-info div {
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.contact-info .icon {
+  color: #7b4b94;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #7b4b94;
+  font-size: 14pt;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.section-icon {
+  width: 24px;
+  height: 24px;
+  background: #e8dced;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Summary */
+.summary p {
+  text-align: justify;
+}
+
+/* Experience */
+.position {
+  margin-bottom: 18px;
+}
+
+.position-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.position-title {
+  font-weight: 600;
+  color: #7b4b94;
+  font-size: 11pt;
+}
+
+.position-dates {
+  font-size: 10pt;
+  color: #666;
+}
+
+.position-summary {
+  font-style: italic;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.highlights {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+.highlights li {
+  margin-bottom: 3px;
+}
+
+/* Education */
+.education-item {
+  margin-bottom: 8px;
+}
+
+.degree {
+  font-weight: 600;
+  color: #7b4b94;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 15px;
+}
+
+.skill-category {
+  margin-bottom: 8px;
+}
+
+.skill-category strong {
+  color: #7b4b94;
+}
+
+/* Print styles */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .resume {
+    padding: 0.25in;
+  }
+
+  .section {
+    page-break-inside: avoid;
+  }
+
+  .position {
+    page-break-inside: avoid;
+  }
+}

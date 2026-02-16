@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{profile.name}} - Resume</title>
+  <style>
+    {{{styles}}}
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <!-- Header -->
+    <header class="header">
+      <div class="name">
+        <span class="first">{{profile.name}}</span>
+      </div>
+      <div class="contact-info">
+        <div><span class="icon">&#127968;</span> {{profile.contact.location}}</div>
+        <div><span class="icon">&#128222;</span> {{profile.contact.phone}}</div>
+        <div><span class="icon">&#9993;</span> <a href="mailto:{{profile.contact.email}}">{{profile.contact.email}}</a></div>
+        <div><span class="icon">&#128279;</span> <a href="https://{{profile.contact.linkedin}}">{{profile.contact.linkedin}}</a></div>
+      </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section class="section summary">
+      <h2 class="section-title">
+        <span class="section-icon">&#128221;</span>
+        Professional Summary
+      </h2>
+      <p>{{summary}}</p>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience">
+      <h2 class="section-title">
+        <span class="section-icon">&#128188;</span>
+        Experience
+      </h2>
+      {{#each positions}}
+      <div class="position">
+        <div class="position-header">
+          <span class="position-title">{{title}} | {{company}}</span>
+          <span class="position-dates">{{formatDate start}} - {{formatDate end}} - {{location}}</span>
+        </div>
+        <p class="position-summary">{{summary}}</p>
+        <ul class="highlights">
+          {{#each highlights}}
+          <li>{{this}}</li>
+          {{/each}}
+        </ul>
+      </div>
+      {{/each}}
+    </section>
+
+    <!-- Education -->
+    <section class="section education">
+      <h2 class="section-title">
+        <span class="section-icon">&#127891;</span>
+        Education
+      </h2>
+      {{#each profile.education}}
+      <div class="education-item">
+        <span class="degree">{{field}}</span> | {{school}} - {{degree}}
+      </div>
+      {{/each}}
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills">
+      <h2 class="section-title">
+        <span class="section-icon">&#128736;</span>
+        Skills
+      </h2>
+      <div class="skill-category">
+        <strong>Languages:</strong> {{joinArray profile.skills.languages ", "}}
+      </div>
+      <div class="skill-category">
+        <strong>Frameworks:</strong> {{joinArray profile.skills.frameworks ", "}}
+      </div>
+      <div class="skill-category">
+        <strong>Databases:</strong> {{joinArray profile.skills.databases ", "}}
+      </div>
+      <div class="skill-category">
+        <strong>Tools:</strong> {{joinArray profile.skills.tools ", "}}
+      </div>
+    </section>
+  </div>
+</body>
+</html>

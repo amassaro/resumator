@@ -1,0 +1,53 @@
+name: Jane Doe
+title: Staff Software Engineer
+
+contact:
+  email: jane.doe@example.com
+  phone: "(555) 123-4567"
+  location: San Francisco, CA
+  linkedin: linkedin.com/in/janedoe
+  github: github.com/janedoe
+
+summary:
+  full: |
+    Experienced software engineer with a strong background in building scalable
+    distributed systems and leading engineering teams. Passionate about clean
+    architecture, mentoring developers, and delivering high-quality software
+    that solves real problems. Skilled in full-stack development with deep
+    expertise in cloud infrastructure and modern web technologies.
+  short: |
+    Staff-level engineer with 10+ years building scalable systems. Expert in
+    TypeScript, Python, and cloud architecture. Proven track record leading
+    teams and modernizing legacy platforms.
+
+education:
+  - degree: Master's Degree
+    field: Computer Science
+    school: Stanford University
+  - degree: Bachelor's Degree
+    field: Computer Science
+    school: UC Berkeley
+
+skills:
+  languages:
+    - TypeScript
+    - Python
+    - Go
+    - Rust
+    - SQL
+  frameworks:
+    - React
+    - Node.js
+    - FastAPI
+    - Next.js
+  databases:
+    - PostgreSQL
+    - MongoDB
+    - Redis
+    - Elasticsearch
+  tools:
+    - Docker
+    - Kubernetes
+    - AWS
+    - Terraform
+    - GitHub Actions
